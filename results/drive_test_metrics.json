@@ -1,0 +1,13 @@
+{
+    "Accuracy": 0.9429,
+    "Precision": 0.6542,
+    "Recall / Sensitivity": 0.7366,
+    "Specificity": 0.9627,
+    "F1-score": 0.6929,
+    "Dice coefficient": 0.6929,
+    "IoU": 0.5302,
+    "True Positive": 84406,
+    "True Negative": 1151509,
+    "False Positive": 44621,
+    "False Negative": 30184
+}

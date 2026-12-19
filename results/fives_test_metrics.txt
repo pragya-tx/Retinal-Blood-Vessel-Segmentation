@@ -1,0 +1,6 @@
+Dice coefficient: 0.9051
+IoU: 0.8266
+Accuracy: 0.9823
+Sensitivity: 0.8950
+Specificity: 0.9914
+Precision: 0.9154
